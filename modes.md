@@ -20,10 +20,23 @@ In traitor game mode one or several traitors (disgruntled employees, instigated 
 
 **Antagonists:** 1/3 of players (rounded to nearest integer, minimum 1).
 
+**Late joining antagonists: ** Yes (1 in 3 chance).
+
 **Decoys:** No
 
 **Scored Mode:** Yes
+* Ca -500 points for each completed traitor objective.
+* Points for each surviving crew member (varies depending on how many traitors).
 
 **Hall of Fame Points**
-* Traitors: 1 for successful objective, 1 for winning.
+* Traitors: 1 for successful objective, 1 if score < 0.
 * Crew: 1 point if score is >= 0.
+
+**Objectives**
+_Note: The target of objectives may be other traitors!_
+* Larceny. Stealing unique items like the Chef's Hat, Bible, Sunglasses, Multimeter etc.
+* Assasination. Simply kill (or ensure the death of) another character (not an NPC and not the AI).
+* Sabotage. Destroy (or ensure the destruction of) certain equipment (stationary objects) on the station.
+* Destroy Room. Destroy a room (requires at least 3 bombs going of simultaneously).
+
+
