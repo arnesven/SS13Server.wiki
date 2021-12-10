@@ -1,8 +1,8 @@
 # Game Modes
 Currently the following game modes are implemented:
 
-* Traitor
-* Host
+* [Traitor](https://github.com/arnesven/SS13Server/wiki/modes/traitor)
+* [Host](modes/traitor)
 * Operatives
 * Changeling
 * Rogue AI
