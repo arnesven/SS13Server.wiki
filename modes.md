@@ -20,12 +20,19 @@ In traitor game mode one or several traitors (disgruntled employees, instigated 
 
 **Antagonists:** 1/3 of players (rounded to nearest integer, minimum 1).
 
-**Late joining antagonists: ** Yes (1 in 3 chance).
+**Late joining antagonists:** Yes (1 in 3 chance).
 
 **Decoys:** No
 
+**Game End:** All dead or time's up.
+
+**Outcomes:** 
+* Crew wins (score > 0)
+* Traitors win (score < 0)
+* Draw (score = 0)
+
 **Scored Mode:** Yes
-* Ca -500 points for each completed traitor objective.
+* 500 to 600 negative points for each completed traitor objective.
 * Points for each surviving crew member (varies depending on how many traitors).
 
 **Hall of Fame Points**
@@ -38,5 +45,6 @@ _Note: The target of objectives may be other traitors!_
 * Assasination. Simply kill (or ensure the death of) another character (not an NPC and not the AI).
 * Sabotage. Destroy (or ensure the destruction of) certain equipment (stationary objects) on the station.
 * Destroy Room. Destroy a room (requires at least 3 bombs going of simultaneously).
+* Money. Just grab $$1000, any way you can.
 
 
