@@ -14,3 +14,6 @@ Currently the following game modes are implemented:
 * Mixed
 * Secret
 * Creative (Mostly for debugging purposes)
+
+## Traitor Mode
+In traitor mode...
