@@ -1,7 +1,7 @@
 # Game Modes
 Currently the following game modes are implemented:
 
-* [Traitor](https://github.com/arnesven/SS13Server/wiki/modes/traitor)
+* [Traitor](modes/modes#traitor)
 * [Host](modes/traitor)
 * Operatives
 * Changeling
@@ -15,5 +15,5 @@ Currently the following game modes are implemented:
 * Secret
 * Creative (Mostly for debugging purposes)
 
-## Traitor Mode
+## Traitor
 In traitor mode...
