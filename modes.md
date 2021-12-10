@@ -16,4 +16,4 @@ Currently the following game modes are implemented:
 * Creative (Mostly for debugging purposes)
 
 ## Traitor
-In traitor mode...
+In traitor game mode one or several traitors (disgruntled employees, instigated by the syndicate) are running amuck on the station.
