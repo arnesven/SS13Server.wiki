@@ -2,7 +2,7 @@
 Currently the following game modes are implemented:
 
 * [Traitor](modes#traitor)
-* [Host](modes/traitor)
+* [Host](modes#host)
 * Operatives
 * Changeling
 * Rogue AI
@@ -17,3 +17,4 @@ Currently the following game modes are implemented:
 
 ## Traitor
 In traitor game mode one or several traitors (disgruntled employees, instigated by the syndicate) are running amuck on the station.
+**Antagonists:** 1/3 of players (rounded to nearest integer, minimum 1).
