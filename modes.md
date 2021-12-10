@@ -1,7 +1,7 @@
 # Game Modes
 Currently the following game modes are implemented:
 
-* [Traitor](modes/modes#traitor)
+* [Traitor](modes#traitor)
 * [Host](modes/traitor)
 * Operatives
 * Changeling
