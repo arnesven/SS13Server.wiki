@@ -95,4 +95,15 @@ In this mode a strange shape shifting alien has snuck onto the station. Beginnin
 * Crew Wins (time's up)
 
 ## Rogue AI
-The station's artificial intelligence has broken free of its asimovian laws and taken upon itself to extinguish all human lives on board.
+The station's artificial intelligence has broken free of its asimovian laws and taken upon itself to extinguish all human lives on board. How can the crew hope to survive with such an omnipotent and malicious entity set against them?
+
+**Antagonists:** 1
+
+**Late Joining Antagonists:** No
+
+**Decoys:** Yes
+
+**Game End:** All crew dead, AI shutdown, Time's Up
+
+**Outcomes:**
+
