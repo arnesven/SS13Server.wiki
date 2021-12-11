@@ -60,9 +60,23 @@ An infestation has found its way onto the station. There is a Hive somewhere, sp
 
 **Game End:** All dead, all infected, hive destroyed or time's up.
 
-**Oucomes:**
+**Outcomes:**
+* Crew Team Wins (Hive destroyed)
+* Host Team Wins (Hive undestroyed at end of game or all players infected)
 
 ## Operatives
 Syndicate operatives have hijacked a nuclear device and have come to ss13 to blow it to kingdom come. But first they need the heavily guarded launch codes which reside on the "heavily guarded" _Nuclear Disk_. Onboard SS13 the operatives' traitorous contacts have paved the way for an infiltration. Can the Captain and the crew keep the disk out of their hands? Or will they snatch it and launch the nuke before the crew even realizes what's happening?
 
 **Antagonists:** 1/2 of players, rounded down.
+
+**Late Joining Antagonists:**
+
+**Decoys:** Yes
+
+**Game End:** SS13 Nuked, Operatives killed, Time's up
+
+**Outcomes:**
+* Crew Team Wins (Operatives killed or Time's up)
+* Operatives Win (SS13 Nuked)
+
+## Changeling
