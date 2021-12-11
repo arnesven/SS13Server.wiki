@@ -54,3 +54,7 @@ An infestation has found its way onto the station. There is a Hive somewhere, sp
 
 **Antagonists:** 1 initially, can infected others.
 
+**Late Joining Antagonists:** No
+
+**Decoys:** No
+
