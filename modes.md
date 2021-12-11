@@ -58,3 +58,6 @@ An infestation has found its way onto the station. There is a Hive somewhere, sp
 
 **Decoys:** No
 
+**Game End:** All dead, all infected, hive destroyed or time's up.
+
+**Oucomes:**
