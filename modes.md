@@ -5,7 +5,7 @@ Currently the following game modes are implemented:
 * [Host](modes#host)
 * [Operatives](modes#operatives)
 * [Changeling](modes#changeling)
-* Rogue AI
+* [Rogue AI](modes#rogue-ai)
 * Armageddon
 * Mutiny
 * Wizard
@@ -93,3 +93,6 @@ In this mode a strange shape shifting alien has snuck onto the station. Beginnin
 **Outcomes:**
 * Changeling Wins (All crew dead)
 * Crew Wins (time's up)
+
+## Rogue AI
+The station's artificial intelligence has broken free of its asimovian laws and taken upon itself to extinguish all human lives on board.
