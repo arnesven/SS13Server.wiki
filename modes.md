@@ -4,7 +4,7 @@ Currently the following game modes are implemented:
 * [Traitor](modes#traitor)
 * [Host](modes#host)
 * [Operatives](modes#operatives)
-* Changeling
+* [Changeling](modes#changeling)
 * Rogue AI
 * Armageddon
 * Mutiny
