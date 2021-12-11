@@ -80,4 +80,16 @@ Syndicate operatives have hijacked a nuclear device and have come to ss13 to blo
 * Operatives Win (SS13 Nuked)
 
 ## Changeling
-In this mode a strange shape shifting creature has snuck onto the station. Beginning as a parasite-looking critter it can use its proboscis to suck the fluids out of any living creature, asuming that creature's form, thus completely mimicking them! The victim's body is shriveled up into a dry, blackened husk. After absorbing a certain number of creatures, the changeling can transform into its ultimate form, a powerful, tougj and deadly monster, hell bent on killing the entire crew!
+In this mode a strange shape shifting alien has snuck onto the station. Beginning as a parasite-looking critter it can use its proboscis to suck the fluids out of any living creature, asuming that creature's form, thus completely mimicking them! The victim's body is shriveled up into a dry, blackened husk. After absorbing a certain number of creatures, the changeling can transform into its ultimate form, a powerful, tough and deadly monster, hell bent on killing the entire crew!
+
+**Antagonists:** 1
+
+**Late Joining Antagonists:** No
+
+**Decoys:** Yes
+
+**Game End:** All crew dead or time's up.
+
+**Outcomes:**
+* Changeling Wins (All crew dead)
+* Crew Wins (time's up)
