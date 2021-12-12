@@ -15,6 +15,8 @@ Currently the following game modes are implemented:
 * Secret
 * Creative (Mostly for debugging purposes)
 
+The descriptions below describe how many and what antagonists exist in the game mode (if any). The crew are assumed to be the protagonists. _Late Joining Antagonists_ describe if a player who joins the game after it has started can become an antagonist. _Decoys_ are NPCs which antagonists can safely claim to be (and know the real location of). Below you will also find how each game mode is won or lost by different teams and how Hall of Fame Points are scored for the particular mode.
+
 ## Traitor
 In traitor game mode one or several traitors (disgruntled employees, instigated by the syndicate) are running amuck on the station. Each traitor gets an objective (usually something nasty) and a PDA, which is a device to tele-order nasty items and to see who the other traitors are.
 
@@ -137,6 +139,12 @@ _The crew has had enough of the accursed yoke of the moronic Captain, viva la re
 _An intergalactic hedge wizard has been contracted by the Syndicate to infiltrate SS13 and wreak havoc upon its denizens. The wizard has a multitude of spells and magic equipment at its disposal. Can (s)he accomplish his/her objective before the crew takes defensive action and neutralizes the arcane threat?_
 
 This mode is similar to Traitor mode (a _scored_ mode). The wizard spawns on a separate space ship and can enter ss13 in two ways; either dock with ss13 or teleport in by use of a crystal ball.
+
+**Antagonists:** 1
+
+**Late Joining Antagonists:** No
+
+**Decoys:** Yes
 
 **Notable Spells**
 * Teleport (through walls to nearby rooms
