@@ -9,7 +9,7 @@ Currently the following game modes are implemented:
 * [Armageddon](modes#armageddon)
 * [Mutiny](modes#mutiny)
 * [Wizard](modes#wizard)
-* Hunt
+* [Hunt](modes#hunt)
 * Pirates
 * Mixed
 * Secret
@@ -161,3 +161,6 @@ This mode is similar to Traitor mode (a _scored_ mode). The wizard spawns on a s
 * Cluwn (transforms target into insane Irish clown)
 * Sectum Sempra (lacerates the target)
 * Tim's Spell (Detonates the caster and all corpses in the room).
+
+## Hunt
+![Hunt mode](https://www.ida.liu.se/~erini02/ss13/aliens2.jpg)
