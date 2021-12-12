@@ -136,4 +136,7 @@ The crew has had enough of the accursed yoke of the moronic Captain, viva la rev
 ## Wizard
 An intergalactic hedge wizard has been contracted by the Syndicate to infiltrate SS13 and wreak havoc upon its denizens. The wizard has a multitude of spells and magic equipment at its disposal. Can (s)he accomplish his/her objective before the crew takes defensive action and neutralizes the arcane threat?
 
-This mode is similar to Traitor mode.
+This mode is similar to Traitor mode. The wizard spawns on a separate space ship and can enter ss13 in two ways; either dock with ss13 or teleport in by use of a crystal ball.
+
+**Notable Spells**
+
