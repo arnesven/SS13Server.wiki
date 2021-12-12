@@ -139,8 +139,8 @@ _An intergalactic hedge wizard has been contracted by the Syndicate to infiltrat
 This mode is similar to Traitor mode (a _scored_ mode). The wizard spawns on a separate space ship and can enter ss13 in two ways; either dock with ss13 or teleport in by use of a crystal ball.
 
 **Notable Spells**
-* Teleport
-* Invisible
+* Teleport (through walls to nearby rooms
+* Invisible (for 5 turns)
 * Polymorph (transforms target into animal)
 * Cluwn (transforms target into insane Irish clown)
 * Sectum Sempra (lacerates the target)
