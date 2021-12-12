@@ -164,3 +164,4 @@ This mode is similar to Traitor mode (a _scored_ mode). The wizard spawns on a s
 
 ## Hunt
 ![Hunt mode](https://www.ida.liu.se/~erini02/ss13/aliens2.jpg)
+_A dangerous xenomorph has entered the station. It is ever growing, ever hungry and lays eggs._
