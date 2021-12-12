@@ -7,7 +7,7 @@ Currently the following game modes are implemented:
 * [Changeling](modes#changeling)
 * [Rogue AI](modes#rogue-ai)
 * [Armageddon](modes#armageddon)
-* Mutiny
+* [Mutiny](modes#mutiny)
 * Wizard
 * Hunt
 * Pirates
@@ -117,3 +117,18 @@ Armageddon has come to ss13! Fires, hullbreaches, radiation storms and aliens an
 **Game End:** All dead or Time's Up.
 
 **Outcomes:**
+
+## Mutiny
+The crew has had enough of the accursed yoke of the moronic Captain, viva la revolution!
+
+**Antagonists:** everybody except Captain, Head of Staff and Captain's Daughter.
+
+**Late Joining Antagonists:** Yes (same rules as above).
+
+**Decoys:** No
+
+**Game End:** Captain dead and Time's Up.
+
+**Outcomes:**
+* Mutiny Successful (Captain Dead)
+* Mutiny Failed (Time's Up)
