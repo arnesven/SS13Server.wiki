@@ -6,7 +6,7 @@ Currently the following game modes are implemented:
 * [Operatives](modes#operatives)
 * [Changeling](modes#changeling)
 * [Rogue AI](modes#rogue-ai)
-* Armageddon
+* [Armageddon](modes#armageddon)
 * Mutiny
 * Wizard
 * Hunt
@@ -109,3 +109,11 @@ The station's artificial intelligence has broken free of its asimovian laws and 
 * Crew Team Wins (AI shutdown)
 * Rogue AI Wins (All crew dead, Time's Up)
 
+## Armageddon
+Armageddon has come to ss13! Fires, hullbreaches, radiation storms and aliens and more ravage the pore station and her crew. Of course, the crew have seen such cosmic events before, but not with this intensity! However, one thing the crew haven't seen before: Zombies! Fallen crew will return as zombies to stalk the halls. Just you try to survive!
+
+**Antagonists:** None
+
+**Game End:** All dead or Time's Up.
+
+**Outcomes:**
