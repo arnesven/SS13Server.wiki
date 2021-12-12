@@ -127,7 +127,7 @@ _Armageddon has come to ss13! Fires, hullbreaches, radiation storms and aliens a
 **Outcomes:**
 
 ## Mutiny
-![Mutiny mode](https://raremoviecollector.com/wp-content/uploads/2016/05/mutiny-in-outer-space-1965a-rmc.jpg)
+![Mutiny mode](https://horrorpediadotcom.files.wordpress.com/2016/07/mutiny-in-outer-space.jpg?w=441&h=331)
 _The crew has had enough of the accursed yoke of the moronic Captain, viva la revolution!_
 
 **Antagonists:** everybody except Captain, Head of Staff and Captain's Daughter.
