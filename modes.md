@@ -143,3 +143,4 @@ This mode is similar to Traitor mode (a _scored_ mode). The wizard spawns on a s
 * Invisible
 * Polymorph (transforms target into animal)
 * Cluwn (transforms target into insane Irish clown)
+* Tim's Spell (Detonates the caster and all corpses in the room).
