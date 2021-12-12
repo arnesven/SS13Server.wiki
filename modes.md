@@ -10,7 +10,7 @@ Currently the following game modes are implemented:
 * [Mutiny](modes#mutiny)
 * [Wizard](modes#wizard)
 * [Hunt](modes#hunt)
-* Pirates
+* [Pirates](modes#pirates)
 * Mixed
 * Secret
 * Creative (Mostly for debugging purposes)
@@ -165,3 +165,7 @@ This mode is similar to Traitor mode (a _scored_ mode). The wizard spawns on a s
 ## Hunt
 ![Hunt mode](https://www.ida.liu.se/~erini02/ss13/aliens2.jpg)
 _A dangerous xenomorph has entered the station. It is ever growing, ever hungry and lays eggs._
+
+## Pirates
+![Pirated mode](https://www.ida.liu.se/~erini02/ss13/pirates.jpg)
+_The notorious pirate king, crime lord, bodybuilder, black marketeer and ladies man Captain H. Eastwood has set his sights on SS13._
