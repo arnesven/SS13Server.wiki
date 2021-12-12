@@ -53,6 +53,7 @@ _Note: The target of objectives may be other traitors!_
 * Money. Just grab $$1000, any way you can.
 
 ## Host
+![Host mode](https://www.ida.liu.se/~erini02/ss13/host.gif)
 _An infestation has found its way onto the station. There is a Hive somewhere, spreading parasites. There is also an infected crewmember (the host) who is spreading a contagious frenzied disease. Can the crew find and the destroy the Hive before the infected lunatics bring them all down?_
 
 **Antagonists:** 1 initially, can infected others.
