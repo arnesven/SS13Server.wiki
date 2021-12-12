@@ -69,6 +69,7 @@ _An infestation has found its way onto the station. There is a Hive somewhere, s
 * Host Team Wins (Hive undestroyed at end of game or all players infected)
 
 ## Operatives
+![Operatives mode](https://www.ida.liu.se/~erini02/ss13/disk.jpg)
 _Syndicate operatives have hijacked a nuclear device and have come to ss13 to blow it to kingdom come. But first they need the heavily guarded launch codes which reside on the "heavily guarded" _Nuclear Disk_. Onboard SS13 the operatives' traitorous contacts have paved the way for an infiltration. Can the Captain and the crew keep the disk out of their hands? Or will they snatch it and launch the nuke before the crew even realizes what's happening?_
 
 **Antagonists:** 1/2 of players, rounded down.
@@ -84,6 +85,7 @@ _Syndicate operatives have hijacked a nuclear device and have come to ss13 to bl
 * Operatives Win (SS13 Nuked)
 
 ## Changeling
+![Changeling mode](https://www.ida.liu.se/~erini02/ss13/thething.jpg)
 In this mode a strange shape shifting alien has snuck onto the station. Beginning as a parasite-looking critter it can use its proboscis to suck the fluids out of any living creature, asuming that creature's form, thus completely mimicking them! The victim's body is shriveled up into a dry, blackened husk. After absorbing a certain number of creatures, the changeling can transform into its ultimate form, a powerful, tough and deadly monster, hell bent on killing the entire crew!
 
 **Antagonists:** 1
