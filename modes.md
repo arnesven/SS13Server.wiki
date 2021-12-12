@@ -50,7 +50,7 @@ _Note: The target of objectives may be other traitors!_
 * Money. Just grab $$1000, any way you can.
 
 ## Host
-An infestation has found its way onto the station. There is a Hive somewhere, spreading parasites. There is also an infected crewmember (the host) who is spreading a contagious frenzied disease. Can the crew find and the destroy the Hive before the infected lunatics bring them all down?
+_An infestation has found its way onto the station. There is a Hive somewhere, spreading parasites. There is also an infected crewmember (the host) who is spreading a contagious frenzied disease. Can the crew find and the destroy the Hive before the infected lunatics bring them all down?_
 
 **Antagonists:** 1 initially, can infected others.
 
@@ -65,7 +65,7 @@ An infestation has found its way onto the station. There is a Hive somewhere, sp
 * Host Team Wins (Hive undestroyed at end of game or all players infected)
 
 ## Operatives
-Syndicate operatives have hijacked a nuclear device and have come to ss13 to blow it to kingdom come. But first they need the heavily guarded launch codes which reside on the "heavily guarded" _Nuclear Disk_. Onboard SS13 the operatives' traitorous contacts have paved the way for an infiltration. Can the Captain and the crew keep the disk out of their hands? Or will they snatch it and launch the nuke before the crew even realizes what's happening?
+_Syndicate operatives have hijacked a nuclear device and have come to ss13 to blow it to kingdom come. But first they need the heavily guarded launch codes which reside on the "heavily guarded" _Nuclear Disk_. Onboard SS13 the operatives' traitorous contacts have paved the way for an infiltration. Can the Captain and the crew keep the disk out of their hands? Or will they snatch it and launch the nuke before the crew even realizes what's happening?_
 
 **Antagonists:** 1/2 of players, rounded down.
 
@@ -95,7 +95,7 @@ In this mode a strange shape shifting alien has snuck onto the station. Beginnin
 * Crew Wins (time's up)
 
 ## Rogue AI
-The station's artificial intelligence has broken free of its asimovian laws and taken upon itself to extinguish all human lives on board. How can the crew hope to survive with such an omnipotent and malicious entity set against them? There is only one course of action, the AI must be shut down.
+_The station's artificial intelligence has broken free of its asimovian laws and taken upon itself to extinguish all human lives on board. How can the crew hope to survive with such an omnipotent and malicious entity set against them? There is only one course of action, the AI must be shut down._
 
 **Antagonists:** 1
 
@@ -110,7 +110,7 @@ The station's artificial intelligence has broken free of its asimovian laws and 
 * Rogue AI Wins (All crew dead, Time's Up)
 
 ## Armageddon
-Armageddon has come to ss13! Fires, hullbreaches, radiation storms and aliens and more ravage the pore station and her crew. Of course, the crew have seen such cosmic events before, but not with this intensity! However, one thing the crew haven't seen before: Zombies! Fallen crew will return as zombies to stalk the halls. Just you try to survive!
+_Armageddon has come to ss13! Fires, hullbreaches, radiation storms and aliens and more ravage the pore station and her crew. Of course, the crew have seen such cosmic events before, but not with this intensity! However, one thing the crew haven't seen before: Zombies! Fallen crew will return as zombies to stalk the halls. Just you try to survive!_
 
 **Antagonists:** None
 
@@ -119,7 +119,7 @@ Armageddon has come to ss13! Fires, hullbreaches, radiation storms and aliens an
 **Outcomes:**
 
 ## Mutiny
-The crew has had enough of the accursed yoke of the moronic Captain, viva la revolution!
+_The crew has had enough of the accursed yoke of the moronic Captain, viva la revolution!_
 
 **Antagonists:** everybody except Captain, Head of Staff and Captain's Daughter.
 
@@ -134,9 +134,9 @@ The crew has had enough of the accursed yoke of the moronic Captain, viva la rev
 * Mutiny Failed (Time's Up)
 
 ## Wizard
-An intergalactic hedge wizard has been contracted by the Syndicate to infiltrate SS13 and wreak havoc upon its denizens. The wizard has a multitude of spells and magic equipment at its disposal. Can (s)he accomplish his/her objective before the crew takes defensive action and neutralizes the arcane threat?
+_An intergalactic hedge wizard has been contracted by the Syndicate to infiltrate SS13 and wreak havoc upon its denizens. The wizard has a multitude of spells and magic equipment at its disposal. Can (s)he accomplish his/her objective before the crew takes defensive action and neutralizes the arcane threat?_
 
-This mode is similar to Traitor mode. The wizard spawns on a separate space ship and can enter ss13 in two ways; either dock with ss13 or teleport in by use of a crystal ball.
+This mode is similar to Traitor mode (a _scored_ mode). The wizard spawns on a separate space ship and can enter ss13 in two ways; either dock with ss13 or teleport in by use of a crystal ball.
 
 **Notable Spells**
 
