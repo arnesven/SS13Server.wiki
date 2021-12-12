@@ -127,6 +127,7 @@ _Armageddon has come to ss13! Fires, hullbreaches, radiation storms and aliens a
 **Outcomes:**
 
 ## Mutiny
+![Mutiny mode](https://raremoviecollector.com/wp-content/uploads/2016/05/mutiny-in-outer-space-1965a-rmc.jpg)
 _The crew has had enough of the accursed yoke of the moronic Captain, viva la revolution!_
 
 **Antagonists:** everybody except Captain, Head of Staff and Captain's Daughter.
@@ -142,6 +143,7 @@ _The crew has had enough of the accursed yoke of the moronic Captain, viva la re
 * Mutiny Failed (Time's Up)
 
 ## Wizard
+![Wizard mode](https://www.ida.liu.se/~erini02/ss13/wizard.jpg)
 _An intergalactic hedge wizard has been contracted by the Syndicate to infiltrate SS13 and wreak havoc upon its denizens. The wizard has a multitude of spells and magic equipment at its disposal. Can (s)he accomplish his/her objective before the crew takes defensive action and neutralizes the arcane threat?_
 
 This mode is similar to Traitor mode (a _scored_ mode). The wizard spawns on a separate space ship and can enter ss13 in two ways; either dock with ss13 or teleport in by use of a crystal ball.
