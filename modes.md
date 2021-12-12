@@ -169,3 +169,5 @@ _A dangerous xenomorph has entered the station. It is ever growing, ever hungry 
 ## Pirates
 ![Pirated mode](https://www.ida.liu.se/~erini02/ss13/pirates.jpg)
 _The notorious pirate king, crime lord, bodybuilder, black marketeer and ladies man Captain H. Eastwood has set his sights on SS13._
+
+Pirates mode is similar to Traitor mode (it is a _scored_ mode). The pirate Captain is a traitor with a special objective.
