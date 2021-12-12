@@ -18,6 +18,7 @@ Currently the following game modes are implemented:
 The descriptions below describe how many and what antagonists exist in the game mode (if any). The crew are assumed to be the protagonists. _Late Joining Antagonists_ describe if a player who joins the game after it has started can become an antagonist. _Decoys_ are NPCs which antagonists can safely claim to be (and know the real location of). Below you will also find how each game mode is won or lost by different teams and how Hall of Fame Points are scored for the particular mode.
 
 ## Traitor
+![Traitor mode](https://www.ida.liu.se/~erini02/ss13/traitors.jpg)
 In traitor game mode one or several traitors (disgruntled employees, instigated by the syndicate) are running amuck on the station. Each traitor gets an objective (usually something nasty) and a PDA, which is a device to tele-order nasty items and to see who the other traitors are.
 
 **Antagonists:** 1/3 of players (rounded to nearest integer, minimum 1).
