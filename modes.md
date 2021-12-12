@@ -101,6 +101,7 @@ In this mode a strange shape shifting alien has snuck onto the station. Beginnin
 * Crew Wins (time's up)
 
 ## Rogue AI
+![Rogue AI mode](https://www.ida.liu.se/~erini02/ss13/hal.jpg)
 _The station's artificial intelligence has broken free of its asimovian laws and taken upon itself to extinguish all human lives on board. How can the crew hope to survive with such an omnipotent and malicious entity set against them? There is only one course of action, the AI must be shut down._
 
 **Antagonists:** 1
@@ -116,6 +117,7 @@ _The station's artificial intelligence has broken free of its asimovian laws and
 * Rogue AI Wins (All crew dead, Time's Up)
 
 ## Armageddon
+![Armageddon mode](https://www.ida.liu.se/~erini02/ss13/armageddon.jpg)
 _Armageddon has come to ss13! Fires, hullbreaches, radiation storms and aliens and more ravage the pore station and her crew. Of course, the crew have seen such cosmic events before, but not with this intensity! However, one thing the crew haven't seen before: Zombies! Fallen crew will return as zombies to stalk the halls. Just you try to survive!_
 
 **Antagonists:** None
