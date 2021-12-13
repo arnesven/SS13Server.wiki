@@ -25,4 +25,5 @@ Depending on the game mode you will want to take different actions to ensure vic
 |---------|-------|---------------|
 | Traitor | PDAs  | Find and arrest traitors. |
 | Host    | Somebody tries to infect you, or lots of parasites. | Find Hive and burn it. |
-| Operatives | Dude in red space suit  or black jump suit. | Prevent operatives from getting Nuclear Disk. |
+| Operatives | Dude in red space suit  or black jump suit. | Prevent operatives from getting Nuclear Disk. | Changeling | Husks, or somebody sucks you with proboscis | Flee, or band together and kill it. |
+| Armageddon | Zombies and general craziness | Survive and/or evacuate |
