@@ -12,7 +12,7 @@ Currently the following game modes are implemented:
 * [Hunt](modes#hunt)
 * [Pirates](modes#pirates)
 * [Mixed](modes#mixed)
-* Secret
+* [Secret](modes#secret)
 * Creative (Mostly for debugging purposes)
 
 The descriptions below describe how many and what antagonists exist in the game mode (if any). The crew are assumed to be the protagonists. _Late Joining Antagonists_ describe if a player who joins the game after it has started can become an antagonist. _Decoys_ are NPCs which antagonists can safely claim to be (and know the real location of). Below you will also find how each game mode is won or lost by different teams and how Hall of Fame Points are scored for the particular mode.
@@ -202,3 +202,11 @@ Mixed game mode is a combination of Traitor, Host, Operatives, and Changeling.
 **Outcomes:**
 * Operative Team Wins (SS13 Nuked)
 * Undicided (Alld dead or Time's up)
+
+## Secret
+In secret game mode, the mode is unknown to the protagonists. The crew must figure out what's going on (and then act). All modes except creative are possible, albeit not evenly distributed. Since the actual probabilities are subject to change, only a abstract distribution is presented here:
+
+
+| Traitor    | Very Often |
+| Operatives | Often |
+| Host       | Often |
