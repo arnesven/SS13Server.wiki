@@ -22,7 +22,7 @@ The body icon in the top left corner will show your current health (green is goo
 Depending on the game mode you will want to take different actions to ensure victory for your team. If the game mode is _Secret_ you must first figure out what mode it is (unless you are an antagonist). Here are some clues:
 
 | Mode    | Clues | How to handle |
-+---------+-------+---------------+
+|---------|-------|---------------|
 | Traitor | PDAs  | Find and arrest traitors. |
 | Host    | Somebody tries to infect you, or lots of parasites. | Find Hive and burn it. |
 | Operatives | Dude in red space suit  or black jump suit. | Prevent operatives from getting Nuclear Disk. |
