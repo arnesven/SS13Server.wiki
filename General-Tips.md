@@ -2,10 +2,10 @@
 Although it's mostly "learn on the job", some advice is compiled below to help you in your everyday life on the station.
 
 ## Staying Alive
-**Mind Your Environment.** Always keep an eye on the text pane to the left in the UI. Most of the things your character experiences are written. The station is a hazardous place, more inhospitable than many planets deemed utterly uninhabitable. Keep an eye out for fires, radiation storms, hostile creatures and pressure anomalies (the kPa icon in the top right corner will show you the current room's pressure if you hover your mouse over it).
-
 **Mind Your Health.**
 The body icon in the top left corner will show your current health (green is good, yellow/red is bad and "critical" means near death. If you need healing, food will heal you a bit (especially food cooked by others) and there's a med patch (as well as other useful stuff) in your emergency kit.
+
+**Mind Your Environment.** Always keep an eye on the text pane to the left in the UI. Most of the things your character experiences are written. The station is a hazardous place, more inhospitable than many planets deemed utterly uninhabitable. Keep an eye out for fires, radiation storms, hostile creatures and pressure anomalies (the kPa icon in the top right corner will show you the current room's pressure if you hover your mouse over it).
 
 | Danger | How to deal with |
 |--------|------------------|
@@ -17,3 +17,12 @@ The body icon in the top left corner will show your current health (green is goo
 | Criminals | Report them, run |
 
 ... and if it looks like you're really screwed you can always call the Escape Shuttle and evacuate the station. 
+
+## Know the Mode
+Depending on the game mode you will want to take different actions to ensure victory for your team. If the game mode is _Secret_ you must first figure out what mode it is (unless you are an antagonist). Here are some clues:
+
+| Mode    | Clues | How to handle |
++---------+-------+---------------|
+| Traitor | PDAs  | Find and arrest traitors. |
+| Host    | Somebody tries to infect you, or lots of parasites. | Find Hive and burn it. |
+| Operatives | Dude in red space suit  or black jump suit. | Prevent operatives from getting Nuclear Disk. |
