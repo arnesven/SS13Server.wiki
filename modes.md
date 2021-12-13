@@ -11,7 +11,7 @@ Currently the following game modes are implemented:
 * [Wizard](modes#wizard)
 * [Hunt](modes#hunt)
 * [Pirates](modes#pirates)
-* Mixed
+* [Mixed](modes#mixed)
 * Secret
 * Creative (Mostly for debugging purposes)
 
@@ -171,3 +171,6 @@ _A dangerous xenomorph has entered the station. It is ever growing, ever hungry 
 _The notorious pirate king, crime lord, bodybuilder, black marketeer and ladies man Captain H. Eastwood has set his sights on SS13._
 
 Pirates mode is similar to Traitor mode (it is a _scored_ mode). The pirate Captain is a traitor with a special objective.
+
+## Mixed
+Mixed game mode is a combination of Traitor, Host, Operatives, and Changeling.
