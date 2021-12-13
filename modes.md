@@ -74,7 +74,7 @@ _Syndicate operatives have hijacked a nuclear device and have come to ss13 to bl
 
 **Antagonists:** 1/2 of players, rounded down.
 
-**Late Joining Antagonists:**
+**Late Joining Antagonists:** No
 
 **Decoys:** Yes
 
@@ -176,4 +176,14 @@ Pirates mode is similar to Traitor mode (it is a _scored_ mode). The pirate Capt
 ![Mixed mode](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Mixing_and_mastering.jpg/800px-Mixing_and_mastering.jpg)
 Mixed game mode is a combination of Traitor, Host, Operatives, and Changeling.
 
+**Antagonists:** 1/3 of players becone operatives. 1/3 become traitors (but a player cannot be both operative and traitor). 1 Host, 1 Changeling.
+
+**Late Joining Antagonists:** No
+
+**Decoys:** Yes (for changeling and operatives)
+
 **Game End:** All dead, SS13 Nuked, Time's Up
+
+**Outcomes:**
+* Operative Team Wins (SS13 Nuked)
+* Undicided (Alld dead or Time's up)
