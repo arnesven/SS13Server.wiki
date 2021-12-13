@@ -6,3 +6,7 @@ Although it's mostly "learn on the job", some advice is compiled below to help y
 
 **Mind Your Health.**
 The body icon in the top left corner will show your current health (green is good, yellow/red is bad and "critical" means near death. If you need healing, food will heal you a bit (especially food cooked by others) and there's a med patch in your emergency kit.
+
+| Danger | How to deal with |
+|--------|------------------|
+| Fire   | Put out with Fire Extinguisher, Close Fire Doors, Run|
