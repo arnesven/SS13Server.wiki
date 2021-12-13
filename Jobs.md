@@ -5,7 +5,7 @@ Currently the following jobs can be selected on the station:
 * [Security Officer](jobs#security-officer)
 * [Detective](jobs#detective)
 * [Science Officer](jobs#science-officer)
-* Engineer
+* [Engineer](engineer)
 * Architect
 * Roboticist
 * Quartermaster
@@ -36,4 +36,7 @@ Currently the following jobs can be selected on the station:
 
 ## Science Officer
 **Duties:** Oversee and perform scientific experiments on and off the station.
+
+## Engineer
+**Duties:** Keep station powered.
 
