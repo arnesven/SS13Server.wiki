@@ -28,3 +28,6 @@ Depending on the [game mode](modes) you will want to take different actions to e
 | Operatives | Dude in red space suit  or black jump suit. | Prevent operatives from getting Nuclear Disk. | Changeling | Husks, or somebody sucks you with proboscis | Flee, or band together and kill it. |
 | Rogue AI | AI acting weird | Shut down AI |
 | Armageddon | Zombies and general craziness | Survive and/or evacuate |
+
+## Do Your Job
+Don't have anything to do? Do your job! The rest of your crew is depending on you not screwing up your assignments. For details see the [jobs page](jobs).
