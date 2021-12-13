@@ -208,9 +208,15 @@ In secret game mode, the mode is unknown to the protagonists. The crew must figu
 
 | Mode       | Probability |
 |------------|-------------|
-| Traitor    | Very Often |
-| Operatives | Often |
-| Host       | Often |
+| Traitor    | Often       |
+| Operatives | Sometimes |
+| Host       | Sometimes |
 | Changeling | Sometimes |
 | Rogue AI   | Rarely |
+| Mutiny     | Rarely |
+| Wizard     | Rarely |
+| Hunt       | Rarely |
+| Pirates    | Rarely |
+| Armageddon | Rarely |
+| Mixed      | Rarely |
 
