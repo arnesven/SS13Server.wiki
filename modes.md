@@ -173,4 +173,7 @@ _The notorious pirate king, crime lord, bodybuilder, black marketeer and ladies 
 Pirates mode is similar to Traitor mode (it is a _scored_ mode). The pirate Captain is a traitor with a special objective.
 
 ## Mixed
+![Mixed mode](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Mixing_and_mastering.jpg/800px-Mixing_and_mastering.jpg)
 Mixed game mode is a combination of Traitor, Host, Operatives, and Changeling.
+
+**Game End:** All dead, SS13 Nuked, Time's Up
