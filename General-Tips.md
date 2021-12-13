@@ -16,4 +16,4 @@ The body icon in the top left corner will show your current health (green is goo
 | Hostiles | Shoot them, run |
 | Criminals | Report them, run |
 
-... and if it looks like you're really screwed you
+... and if it looks like you're really screwed you can always call the Escape Shuttle and evacuate the station. 
