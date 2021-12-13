@@ -166,6 +166,21 @@ This mode is similar to Traitor mode (a _scored_ mode). The wizard spawns on a s
 ![Hunt mode](https://www.ida.liu.se/~erini02/ss13/aliens2.jpg)
 _A dangerous xenomorph has entered the station. It is ever growing, ever hungry and lays eggs._
 
+Hunt game mode is a _Scored_ mode, just like Traitor.
+
+**Antagonists:** originally 1/5 of players (rounded up), but a player respawns as an alien upon death if there are eggs available to be hatched from.
+
+**Late Joining Antagonists:** No
+
+**Decoys:** Yes, for original alien
+
+**Game End:** See Traitor game mode.
+
+**Outcomes:**
+* Alien Team Wins (score < 0)
+* Crew Team Wins (score > 0)
+* Draw (Score = 0)
+
 ## Pirates
 ![Pirated mode](https://www.ida.liu.se/~erini02/ss13/pirates.jpg)
 _The notorious pirate king, crime lord, bodybuilder, black marketeer and ladies man Captain H. Eastwood has set his sights on SS13._
