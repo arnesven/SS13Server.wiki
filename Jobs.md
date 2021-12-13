@@ -8,6 +8,7 @@ Currently the following jobs can be selected on the station:
 * Engineer
 * Architect
 * Roboticist
+* Quartermaster
 * Chemist
 * Geneticist
 * Biologist
@@ -17,3 +18,6 @@ Currently the following jobs can be selected on the station:
 * Chef
 * Chaplain
 * Janitor
+* Staff Assistant
+* Visitor
+* Artificial Intelligence
