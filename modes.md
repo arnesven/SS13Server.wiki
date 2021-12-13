@@ -206,7 +206,10 @@ Mixed game mode is a combination of Traitor, Host, Operatives, and Changeling.
 ## Secret
 In secret game mode, the mode is unknown to the protagonists. The crew must figure out what's going on (and then act). All modes except creative are possible, albeit not evenly distributed. Since the actual probabilities are subject to change, only a abstract distribution is presented here:
 
-
+---
 | Traitor    | Very Often |
 | Operatives | Often |
 | Host       | Often |
+| Changeling | Sometimes |
+| Rogue AI   | Rarely |
+
