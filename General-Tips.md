@@ -19,7 +19,7 @@ The body icon in the top left corner will show your current health (green is goo
 ... and if it looks like you're really screwed you can always call the Escape Shuttle and evacuate the station. 
 
 ## Know the Mode
-Depending on the game mode you will want to take different actions to ensure victory for your team. If the game mode is _Secret_ you must first figure out what mode it is (unless you are an antagonist). Here are some clues:
+Depending on the [game mode](modes) you will want to take different actions to ensure victory for your team. If the game mode is _Secret_ you must first figure out what mode it is (unless you are an antagonist). Here are some clues:
 
 | Mode    | Clues | How to handle |
 |---------|-------|---------------|
