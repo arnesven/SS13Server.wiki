@@ -18,9 +18,9 @@ Currently the following jobs can be selected on the station:
 * [Chef](jobs#chef)
 * [Chaplain](jobs#chaplain)
 * [Janitor](jobs#janitor)
-* Staff Assistant
-* Visitor
-* Artificial Intelligence
+* [Staff Assistant](jobs#staff-assistant)
+* [Visitor](jobs#visitor)
+* [Artificial Intelligence](jobs#artificial-intelligence)
 
 ## Captain
 **Duties:** Ensure station safe and operational. Protect nuclear disk.
@@ -75,3 +75,6 @@ Currently the following jobs can be selected on the station:
 
 ## Janitor
 **Duties:** Clean up messes on the station.
+
+## Staff Assistant
+**Duties:** No specific duties.
