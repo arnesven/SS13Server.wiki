@@ -10,5 +10,6 @@ For now, the following subpages are available:
 
 * [General Tips](general-tips)
 * [Game Modes](modes)
+* [Jobs](jobs)
 
 Enjoy!
