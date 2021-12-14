@@ -31,3 +31,6 @@ Depending on the [game mode](modes) you will want to take different actions to e
 
 ## Do Your Job
 Don't have anything to do? Do your job! The rest of your crew is depending on you not screwing up your assignments. For details see the [jobs page](jobs).
+
+## Communication is Key
+Talking things out with your crewmates can make any situation easier to handle. Use the chat window to communicate. Tick the "Radio" box if you want to speak into your headset, otherwise only players in your room will hear you.
