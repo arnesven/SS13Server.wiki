@@ -29,6 +29,17 @@ Depending on the [game mode](modes) you will want to take different actions to e
 | Rogue AI | AI acting weird | Shut down AI |
 | Armageddon | Zombies and general craziness | Survive and/or evacuate |
 
+## Learn the Station's Layout
+Everything will get much easier once you know the station layout. For reference, here are some key locations on the "Donut" map (aft is left, front is right, starboard is down and port is up.)
+
+| Part | Key Locations |
+|------|---------------|
+| Front| Bridge, Security Station |
+| Port | Shuttle Gate, Sickbay |
+| Aft  | Lab, Greenhouse |
+| Starboard | Kitchen, Bar, Dorms |
+| Center | Generator, Robotics, Armory |
+
 ## Do Your Job
 Don't have anything to do? Do your job! The rest of your crew is depending on you not screwing up your assignments. For details see the [jobs page](jobs).
 
