@@ -6,10 +6,4 @@ The released jar here on github contains source for both server and client, so p
 
 These wiki pages are still much under construction, but bear with me.
 
-For now, the following subpages are available:
-
-* [General Tips](general-tips)
-* [Game Modes](modes)
-* [Jobs](jobs)
-
 Enjoy!
