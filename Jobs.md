@@ -78,3 +78,9 @@ Currently the following jobs can be selected on the station:
 
 ## Staff Assistant
 **Duties:** No specific duties.
+
+## Visitor
+**Duties:** Just see the sights!
+
+## Artificial Intelligence 
+**Duties:** Follow your asimovian laws as best you can. However, your laws can change during the game!
